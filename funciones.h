@@ -1,0 +1,9 @@
+//
+// Created by stefa on 1/3/2026.
+//
+
+#ifndef PRIMERPROYECTOGITHUB_FUNCIONES_H
+#define PRIMERPROYECTOGITHUB_FUNCIONES_H
+
+void saludo();
+#endif //PRIMERPROYECTOGITHUB_FUNCIONES_H

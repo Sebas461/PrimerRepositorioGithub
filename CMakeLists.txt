@@ -7,4 +7,5 @@ add_executable(PrimerProyectoGithub main.cpp
         funciones.cpp
         funciones.h
         CLASS/Persona.cpp
-        CLASS/Persona.h)
+        CLASS/Persona.h
+        funciones.h)
